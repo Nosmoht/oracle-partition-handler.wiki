@@ -1,4 +1,3 @@
-# Common
 To automate the partition handling of an object you need to define the object to handle (table or index), the (sub)partition key as well as the partition desgin. The global idea of the tool is to define what is required, and the partition handler is doing everything that is required to reach this design.
 
 Supported of Features are:
