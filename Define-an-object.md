@@ -1,0 +1,3 @@
+The partition handler is able to handle table and index partitions. Each object which has to be handled has to be defined first. It's possible to set the order in which objects are handled. This is for example required when using Reference Partitioning where the parent table has to be handled before the child table. Objetcs are handled from lowest to highest ORDER#.
+Define a table
+To define a table use the procedure add_table. The following table shows the attributes which can be used to define the table.
