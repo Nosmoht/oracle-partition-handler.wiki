@@ -48,5 +48,7 @@ The following data types are supported for a (sub)partition key:
 * TIMESTAMP(9)
 * TIMESTAMP(9) WITH LOCAL TIME ZONE
 * VARCHAR2
+
 # Logging
+
 All actions done will be logged by the PL/SQL Module log_admin. So it's possible to query the table LOG_ENTRY at every given time to see what the Partition Handler is doing. Additional the information will be set in the Oracle session which runs the Handler. If V$SESSION is queried it can be seen in CLIENT_INFORMATION which objects is currently handled.
