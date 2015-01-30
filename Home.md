@@ -36,3 +36,18 @@ c_par_tech_hash_id      CONSTANT PLS_INTEGER := 3;
 c_par_tech_interval_id  CONSTANT PLS_INTEGER := 4;
 c_par_tech_reference_id CONSTANT PLS_INTEGER := 5;
 `
+
+# Supported data types for (sub)partition keys
+The following data types are supported for a (sub)partition key:
+* CHAR
+* DATE
+* NUMBER
+* TIMESTAMP(0)
+* TIMESTAMP(0) WITH LOCAL TIME ZONE
+* TIMESTAMP(6)
+* TIMESTAMP(6) WITH LOCAL TIME ZONE
+* TIMESTAMP(9)
+* TIMESTAMP(9) WITH LOCAL TIME ZONE
+* VARCHAR2
+# Logging
+All actions done will be logged by the PL/SQL Module log_admin. So it's possible to query the table LOG_ENTRY at every given time to see what the Partition Handler is doing. Additional the information will be set in the Oracle session which runs the Handler. If V$SESSION is queried it can be seen in CLIENT_INFORMATION which objects is currently handled.
